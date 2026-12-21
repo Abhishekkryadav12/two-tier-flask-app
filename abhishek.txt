@@ -1,0 +1,15 @@
+Hello, My Name is Abhishek Yadav.
+
+I am learning DevOps Engineering.
+
+I am working on a Two-Tier Flask Application using:
+- Python Flask
+- MySQL Database
+- Docker
+- Docker Compose
+- Jenkins
+- Git and GitHub
+
+My goal is to learn CI/CD automation and deploy applications using DevOps tools.
+
+Thank You!
